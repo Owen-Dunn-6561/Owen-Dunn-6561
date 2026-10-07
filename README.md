@@ -4,7 +4,7 @@ I'm a recent graduate from the University of North Florida who has a Bachelor's 
 
 ## My Projects
 
-Here are the most recent projects I've worked on.
+Here are the some projects I've worked on.
 
 ### [Guess The Manga Game](https://owen-dunn-6561.github.io/Guess-the-Manga/)
 This has been an ongoing project for a while. The current iteration is a full-stack project with a JavaScript frontend, Python backend using Django, and a MySQL database.
